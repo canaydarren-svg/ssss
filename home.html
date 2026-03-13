@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Corn You Find It? — Home</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+</head>
+<body class="app-page">
+
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <img src="logo.png" alt="Logo" class="nav-logo-img"/>
+        <span class="nav-title">Corn <span class="accent">You Find It?</span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="home.html" class="nav-link active">Home</a></li>
+        <li><a href="myvendors.html" class="nav-link">My Vendors</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="login.html" class="nav-link nav-logout" id="logoutBtn">Logout</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="app-main">
+    <div class="search-bar-wrap">
+      <div class="search-bar">
+        <input type="text" id="locationInput" placeholder="Enter barangay in Pasig City (e.g. Malinao, Kapitolyo...)" autocomplete="off"/>
+        <button id="locateBtn" class="btn-locate">📍 LOCATE ME</button>
+      </div>
+      <div id="barangaySuggestions" class="suggestions-dropdown"></div>
+    </div>
+
+    <div id="mapContainer">
+      <div id="map"></div>
+    </div>
+
+    <div id="vendorResults" class="vendor-results">
+      <div class="results-placeholder">
+        <img src="logo.png" alt="" class="placeholder-logo"/>
+        <p>🌽 Search a barangay in Pasig City to find corn vendors near you!</p>
+      </div>
+    </div>
+  </main>
+
+  <div id="vendorModal" class="modal-overlay">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

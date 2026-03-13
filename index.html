@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Corn You Find It? — Find Cheese Corn Near You</title>
+  <link rel="stylesheet" href="css/landing.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="landingNav">
+    <div class="lnav-inner">
+      <div class="lnav-brand">
+        <img src="logo.png" alt="Logo" class="lnav-logo"/>
+        <span class="lnav-title">Corn <span class="acc">You Find It?</span></span>
+      </div>
+      <ul class="lnav-links">
+        <li><a href="#home" class="lnav-link active">Home</a></li>
+        <li><a href="#about" class="lnav-link">About</a></li>
+        <li><a href="#contact" class="lnav-link">Contact</a></li>
+        <li><a href="login.html" class="lnav-cta">Find Corn 🌽</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <ul class="mobile-menu" id="mobileMenu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="login.html" class="mobile-cta">Find Corn 🌽</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="hero-section">
+    <div class="floating-corn fc1">🌽</div>
+    <div class="floating-corn fc2">🌿</div>
+    <div class="floating-corn fc3">🌽</div>
+    <div class="floating-corn fc4">🍃</div>
+
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge">🌽 Pasig City's #1 Corn App</div>
+        <h1 class="hero-title">Corn <span class="acc">You Find It?</span></h1>
+        <p class="hero-sub">Your go-to platform for locating the <strong>freshest cheese corn vendors</strong> near you — supporting local, one cup at a time.</p>
+
+        <ul class="hero-features">
+          <li><span class="hf-icon">📍</span> Find Nearby Cheese Corn Vendors</li>
+          <li><span class="hf-icon">❤️</span> Support Local Vendors</li>
+          <li><span class="hf-icon">🌍</span> Built for the Pasig Community</li>
+          <li><span class="hf-icon">🌽</span> Never Miss Your Corn Cravings</li>
+        </ul>
+
+        <div class="hero-actions">
+          <a href="login.html" class="btn-find">FIND NOW 🌽</a>
+          <a href="#about" class="btn-learn">Learn More ↓</a>
+        </div>
+
+        <div class="hero-contact-row">
+          <span>📞 0914-247-4567</span>
+          <span>🌐 www.cornyoufindit.com.ph</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-blob"></div>
+        <img src="corn-cup.png" alt="Cheese Corn Cup" class="hero-cup"/>
+        <img src="corn-mascot.png" alt="Corn Mascot" class="hero-mascot"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="about-section">
+    <div class="section-inner">
+      <div class="section-tag">Who We Are</div>
+      <h2 class="section-title">About <span class="acc">Us</span></h2>
+      <p class="section-desc">Our mission is to support local sweet corn vendors and provide a convenient platform to find fresh cheese corn near you.</p>
+
+      <div class="about-grid">
+        <div class="about-card" data-delay="0">
+          <div class="ac-icon">📍</div>
+          <h3>Find Vendors Easily</h3>
+          <p>Browse a live map of nearby cheese corn vendors in Pasig and find your closest stall in seconds.</p>
+        </div>
+        <div class="about-card" data-delay="120">
+          <div class="ac-icon">🤝</div>
+          <h3>Support Local</h3>
+          <p>Every search helps a local vendor. We make it easy to choose community over chains.</p>
+        </div>
+        <div class="about-card" data-delay="240">
+          <div class="ac-icon">🌽</div>
+          <h3>Always Fresh</h3>
+          <p>Vendor listings are kept up to date so you always get hot, fresh, cheesy corn.</p>
+        </div>
+      </div>
+
+      <div class="mission-box">
+        <img src="images/about-corn.png" alt="About Corn" class="mission-img"/>
+        <div class="mission-text">
+          <h3>Our Story</h3>
+          <p>Born in Pasig, Corn You Find It? was created by corn lovers for corn lovers. We noticed how hard it was to find your favorite cheese corn vendor — so we built the solution.</p>
+          <p>We connect buyers and vendors in a fun, easy-to-use platform that celebrates the humble, delicious cheese corn. We believe in uplifting the community one cup at a time.</p>
+          <a href="login.html" class="btn-find" style="display:inline-block;margin-top:20px;font-size:1rem;padding:12px 28px;">Start Finding Corn 🌽</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how-section">
+    <div class="section-inner">
+      <div class="section-tag">Simple & Fast</div>
+      <h2 class="section-title">How It <span class="acc">Works</span></h2>
+      <div class="steps-row">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-icon">📝</div>
+          <h4>Sign In</h4>
+          <p>Enter your name and contact number — no passwords needed!</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-icon">🔍</div>
+          <h4>Search</h4>
+          <p>Type your barangay in Pasig City and hit Locate Me.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-icon">🗺️</div>
+          <h4>Find</h4>
+          <p>See vendors on the map with directions, hours, and prices.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-icon">🌽</div>
+          <h4>Enjoy!</h4>
+          <p>Go get your cheese corn and save your favorite vendors.</p>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:40px;">
+        <a href="login.html" class="btn-find">Get Started 🌽</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="contact-section">
+    <div class="section-inner">
+      <div class="section-tag">Get In Touch</div>
+      <h2 class="section-title">Contact <span class="acc">Us</span></h2>
+      <p class="section-desc">Have questions, want to list your vendor stall, or just want to say hi?</p>
+
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="ci-item">
+            <div class="ci-icon">📞</div>
+            <div><strong>Phone</strong><p>0914-247-4567</p></div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon">🌐</div>
+            <div><strong>Website</strong><p>www.cornyoufindit.com.ph</p></div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon">📍</div>
+            <div><strong>Location</strong><p>Pasig City, Metro Manila, Philippines</p></div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon">🕐</div>
+            <div><strong>Hours</strong><p>Mon–Sun: 8:00 AM – 9:00 PM</p></div>
+          </div>
+          <img src="images/contact-mascot.png" alt="Mascot" class="contact-mascot-img"/>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="cf-group">
+            <label>Your Name</label>
+            <input type="text" id="cfName" placeholder="e.g. Juan dela Cruz" required/>
+          </div>
+          <div class="cf-group">
+            <label>Email Address</label>
+            <input type="email" id="cfEmail" placeholder="your@email.com" required/>
+          </div>
+          <div class="cf-group">
+            <label>Subject</label>
+            <input type="text" id="cfSubject" placeholder="How can we help?"/>
+          </div>
+          <div class="cf-group">
+            <label>Message</label>
+            <textarea id="cfMessage" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn-find" style="width:100%;font-size:1.05rem;">Send Message 🌽</button>
+          <div class="form-success" id="formSuccess">✅ Thanks! We'll get back to you soon.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="landing-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="Logo" class="footer-logo"/>
+        <span>Corn You Find It?</span>
+      </div>
+      <p class="footer-copy">© 2025 Corn You Find It? | Built with 🌽 for Pasig</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="login.html">Launch App →</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/landing.js"></script>
+</body>
+</html>

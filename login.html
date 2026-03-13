@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Corn You Find It? — Login</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body class="login-page">
+
+  <!-- Floating decorations -->
+  <div class="leaf leaf1">🌿</div>
+  <div class="leaf leaf2">🍃</div>
+  <div class="leaf leaf3">🌿</div>
+  <div class="leaf leaf4">🍃</div>
+  <div class="corn-deco corn-d1">🌽</div>
+  <div class="corn-deco corn-d2">🌽</div>
+
+  <div class="login-wrapper">
+    <div class="login-header">
+      <img src="logo.png" alt="Corn You Find It Logo" class="login-logo"/>
+      <h1 class="login-title">Corn <span class="accent">You Find It?</span></h1>
+    </div>
+
+    <div class="login-card">
+      <h2>Welcome Finder! 🌽</h2>
+      <p class="login-sub">Sign in to find your nearest cheese corn vendor</p>
+      <div class="login-divider"></div>
+
+      <form id="loginForm">
+        <div class="field-group">
+          <label>First Name</label>
+          <input type="text" id="firstName" placeholder="First Name" autocomplete="off"/>
+          <span class="field-error" id="firstNameErr"></span>
+        </div>
+        <div class="field-group">
+          <label>Last Name</label>
+          <input type="text" id="lastName" placeholder="Last Name" autocomplete="off"/>
+          <span class="field-error" id="lastNameErr"></span>
+        </div>
+        <div class="field-group">
+          <label>Contact No.</label>
+          <input type="text" id="contactNo" placeholder="Contact No." autocomplete="off"/>
+          <span class="field-error" id="contactErr"></span>
+        </div>
+        <button type="submit" class="btn-signin">
+          SIGN IN <span class="btn-corn">🌽</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

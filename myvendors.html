@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Corn You Find It? — My Vendors</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body class="app-page">
+
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <img src="logo.png" alt="Logo" class="nav-logo-img"/>
+        <span class="nav-title">Corn <span class="accent">You Find It?</span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="home.html" class="nav-link">Home</a></li>
+        <li><a href="myvendors.html" class="nav-link active">My Vendors</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="login.html" class="nav-link nav-logout">Logout</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="app-main">
+    <div class="page-header">
+      <h2 class="page-title">My <span class="accent">Vendors</span></h2>
+      <p class="page-sub">Your saved cheese corn vendors</p>
+    </div>
+
+    <!-- Search -->
+    <div class="mv-search-wrap">
+      <div class="search-bar">
+        <input type="text" id="vendorSearch" placeholder="Search by stall name or barangay..."/>
+        <button id="searchBtn" class="btn-locate">🔍 SEARCH</button>
+      </div>
+    </div>
+
+    <!-- Vendor list -->
+    <div id="myVendorList" class="my-vendor-list"></div>
+    <div id="noResults" class="no-results" style="display:none;">
+      <span>🌽</span>
+      <p>No vendors found. Try a different search.</p>
+    </div>
+  </main>
+
+  <!-- Confirm remove modal -->
+  <div id="removeModal" class="modal-overlay">
+    <div class="modal-card small-modal">
+      <h3>Remove Vendor?</h3>
+      <p>Are you sure you want to remove <strong id="removeVendorName"></strong> from your list?</p>
+      <div class="modal-actions">
+        <button id="confirmRemove" class="btn-danger">Remove</button>
+        <button id="cancelRemove" class="btn-cancel">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/myvendors.js"></script>
+</body>
+</html>
